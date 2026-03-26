@@ -60,5 +60,5 @@ fun GreetingPreview() {
 
 @Composable
 fun CalculatorApp() {
-    Text("Calculette en construction")
+    Text("Calculatrice")
 }
