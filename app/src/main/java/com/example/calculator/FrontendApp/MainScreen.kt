@@ -28,3 +28,24 @@ fun CalculatorApp() {
         }
     }
 }
+
+@Composable
+fun CalculatorButtons(onClick: (String) -> Unit) {
+    val buttons = listOf(
+        listOf("7", "8", "9", "/"),
+        listOf("4", "5", "6", "*"),
+        listOf("1", "2", "3", "-"),
+        listOf("0", "C", "=", "+"),
+    )
+
+    Column {
+        buttons.forEach { row ->
+            Row { row.forEach { btn ->
+                    CalculatorButton(btn) {
+                        onClick(btn) }
+                }
+        }
+    }
+    }
+
+}
